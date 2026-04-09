@@ -1,0 +1,17 @@
+=== HERALD AGENT: MARKETING PACKAGE ===
+
+### Hype Tweet
+"Unlock the power of efficient note-taking! SimpleNoteTaker: Markdown support, rich text formatting, real-time collaboration, and export in multiple formats! #OrganizeYourNotes #TechGadget"
+
+### Sales Page Header & Sub-header
+**Simple NoteTaker**
+
+### Product Hunt Style Description (Why this matters)
+"Transform your note-taking game with SimpleNoteTaker – the ultimate digital assistant. Markdown support for rich text formatting means you can create documents, lists, and tables with ease. Collaboration features make it perfect for teams to work together seamlessly. Export notes in PDF, CSV, and HTML formats, ensuring you have flexible options for sharing and organization."
+
+### SEO Keywords
+1. Digital Note-Taking Tools
+2. Markdown Support
+3. Real-Time Collaboration
+4. Export Formats
+5. Organizational Software
